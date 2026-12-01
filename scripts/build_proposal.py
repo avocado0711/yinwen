@@ -12,10 +12,10 @@ from reportlab.platypus import Paragraph
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "deliverables" / "因问-产品说明计划书.pdf"
-SCREEN_HERO = ROOT / "shots" / "tiles" / "desktop-sec-01-a.jpg"
-SCREEN_EVIDENCE = ROOT / "shots" / "tiles" / "desktop-sec-03-a.jpg"
-SCREEN_CASES = ROOT / "shots" / "tiles" / "desktop-sec-04-a.jpg"
-SCREEN_MOBILE = ROOT / "shots" / "tiles" / "mobile-sec-01-a.jpg"
+SCREEN_HERO = ROOT / "shots" / "ui-map-v2.png"
+SCREEN_EVIDENCE = ROOT / "shots" / "ui-evidence-v2.png"
+SCREEN_CASES = ROOT / "shots" / "ui-path-v2.png"
+SCREEN_MOBILE = ROOT / "shots" / "workspace-v3-mobile.png"
 
 PAGE_W, PAGE_H = A4
 M = 46
@@ -337,7 +337,7 @@ def draw_experience(c):
     )
 
     if SCREEN_CASES.exists():
-        draw_image_cover(c, SCREEN_CASES, M, 470, CONTENT_W, 140, focus_y=0.0)
+        draw_image_cover(c, SCREEN_CASES, M, 470, CONTENT_W, 140, focus_y=0.43)
 
     c.setFillColor(BG_SOFT)
     c.roundRect(M, 276, CONTENT_W, 160, 12, fill=1, stroke=0)

@@ -1,39 +1,36 @@
-# 因问：条件知识探索器
+# 因问研究工作台
 
 kind: software
-deal: hero collage / nav-mega / footer-statement / close-type / surface-pairs / buttons pill / mark ring / palette swap-pastels / type urbanist
-palette: swap-pastels. 冷灰蓝像研究桌的纸面，深青只出现在结论状态和主操作上，避免把知识工具做成娱乐产品。
-voice: technical-dry. 短句优先，先给条件，再给结论；不使用营销口号，不制造确定性。
-primary: 开始研究案例
+deal: app workspace / palette white-link-blue / type plex / buttons solid / mark initial
+palette rationale: 白色工作区和暖灰侧栏适合长时间阅读，蓝色只用于当前状态与主动作；结论面板使用深墨绿形成清晰层级。
+voice: technical-dry. 先显示当前问题、条件、证据和结论；不使用宣传式大标题、口号或渐进式营销段落。
+primary: 导出研究卡
 
-1. workspace: 首屏实时工作台，展示问题、条件控制和动态结论；1 screen
-2. evidence: pinned-chapters 证据流程，按“拆条件、检证据、看翻转”三步展开；2 screens
-3. cases: 四个案例入口，显示不同主题和当前收敛方向；1 screen
-4. method: 证据分层与来源规则，解释事实、经验、价值判断和预测；1 screen
-5. footer: 项目信息、技术边界、GitHub 和赛事信息；1 screen
+## Screen
 
-## Copy fact sheet
+1. shell: 顶部栏提供品牌、案例状态、GitHub 和导出；1 screen
+2. rail: 左侧问题库、搜索、来源概览；在应用壳内滚动
+3. workspace: 当前问题、条件控制、视图标签和证据画布；占据首屏主要空间
+4. inspector: 右侧当前结论、翻转条件、选中证据、来源和导出操作；独立滚动
 
-- What it is: 条件知识探索器
-- For whom: 需要比较多方观点、又不希望直接接受单一 AI 答案的人
-- What they do today: 在多个回答、搜索结果和时间线之间来回切换
-- True difference: 系统先显示隐藏条件，再显示证据，最后指出结论在哪个条件下翻转
-- Input: 知乎站内搜索、热榜、全网搜索、直答 Agent
-- Limit: 公共静态 Demo 只开放四个预计算案例，不在浏览器中直接调用模型
-- Main action: 开始研究案例
+## Views
 
-## Evidence model
+- map: 条件输入、当前判断、证据节点三栏关系图
+- path: 三个条件轴沿水平路径汇入结果
+- evidence: 可按事实、经验、价值和预测筛选的证据表
+- method: 四类证据的判断规则与边界说明
 
-- 事实：可被外部资料核验的陈述
-- 经验：作者基于个人经历形成的观察
-- 价值：涉及取舍和偏好，不能仅凭证据判定对错
-- 预测：关于未来可能发生什么，需要单独标记不确定性
+## Mobile
+
+- 左栏变为抽屉，由顶部菜单打开
+- 工作区与结论面板上下排列
+- 条件控制改为单列，所有操作目标不小于 44px
+- 证据表在窄屏收起来源列，但保留标题、关系、来源和强度
 
 ## Acceptance
 
-- 四个案例都能切换
-- 每个案例至少有两条条件轴可以操作
-- 结论、证据一致度和翻转条件随条件变化
-- 证据可以按事实、经验、价值和预测筛选
-- 支持复制结论和导出 Markdown 研究卡
-- 1440、1024、820、768、390 和 320 宽度无横向溢出
+- 首屏不出现宣传式大标题
+- 第一屏即可切换案例、调整条件、查看结论和证据
+- 四个案例及 32 条证据均可访问
+- 复制与 Markdown 导出正常
+- 320、390、768、820、1024、1440 宽度无横向溢出和控件重叠

@@ -55,5 +55,4 @@ app/                 页面、全局样式和站点图标
 components/          交互工作台与证据浏览器
 lib/demo-data.ts     案例、条件、结论与证据数据
 scripts/             数据完整性检查
-public/runtime-moments/ 滚动证据流程所需的运行时资源
 ```
