@@ -1,0 +1,28 @@
+{
+  "name": "yinwen",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "因问：把知乎上的多元观点变成可探索的条件知识树",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "validate": "node scripts/validate-demo.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "^16.0.7",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.3",
+    "@types/react-dom": "^19.0.2",
+    "eslint": "^9.17.0",
+    "eslint-config-next": "^16.0.7",
+    "typescript": "^5.7.2"
+  }
+}

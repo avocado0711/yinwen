@@ -1,0 +1,32 @@
+# dependencies
+/node_modules
+/.pnpm-store
+
+# next.js
+/.next/
+/out/
+
+# local secrets
+.env
+.env.local
+.env.*.local
+
+# tests and verification
+/playwright-report/
+/test-results/
+/coverage/
+/shots/
+/.taste-skill/
+/work/
+/public/assets/
+
+# personal deliverables not published in the public source repository
+/deliverables/*简历*.pdf
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
